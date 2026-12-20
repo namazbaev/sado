@@ -51,7 +51,7 @@ The table lists every type of data Sado uses.
 | **Glossary and pronunciation list** | In your browser | Included in translation requests, so terms are translated and read the way you set them | Until you delete it |
 | **Voice** — audio read by Gemini TTS | In your browser | No one: replaying a line doesn't send it to the service again | The oldest is removed when the size limit is reached |
 | **Settings** — mode, voice, subtitle style, daily limit, consent | In your browser | No one | Until the extension is removed |
-| **Usage measurements** — today's usage, Gemini TTS count, translation and voice speed, counts for recent lessons (with the lesson identifier, no text) | In your browser | No one. Included in the Yordam (Help) report without the lesson identifier | Reset daily or kept for the last 10 lessons; not removed when you delete a lesson from the Library |
+| **Usage measurements** — today's usage, Gemini TTS count, Gemini TTS request outcomes for the last 7 days (numbers only), translation and voice speed, counts for recent lessons (with the lesson identifier, no text) | In your browser | No one. Included in the Yordam (Help) report without the lesson identifier | Reset daily, or kept for the last 7 days or the last 10 lessons; not removed when you delete a lesson from the Library |
 | **Diagnostics log** — error code, task type, time and site name (for example, udemy) | In your browser, last 50 entries | No one — unless you copy and send it yourself | Old entries are removed automatically |
 | **Subtitle file address** — the subtitle file a page requested and that page's address | In your browser, temporarily | No one | Until the tab or browser is closed |
 

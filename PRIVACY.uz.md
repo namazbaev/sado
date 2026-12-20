@@ -50,7 +50,7 @@ Sado ishlatadigan barcha ma'lumotlar quyidagi jadvalda keltirilgan.
 | **Atamalar va talaffuz lug'ati** | Brauzeringizda | Tarjima so'rovi bilan birga tarjima servisiga — atamalar siz xohlagandek tarjima qilinishi va o'qilishi uchun | O'zingiz o'chirguningizcha |
 | **Ovoz** — Gemini TTS o'qigan audio | Brauzeringizda | Hech kimga: qayta eshitganda jumla servisga qayta yuborilmaydi | Hajm chegarasiga yetganda eng eskisi o'chadi |
 | **Sozlamalar** — rejim, ovoz, subtitr ko'rinishi, kunlik limit, rozilik | Brauzeringizda | Hech kimga | Sadoni brauzerdan o'chirib tashlaguningizcha |
-| **Ish o'lchovlari** — bugungi sarf, Gemini TTS hisobi, tarjima va ovoz tezligi, oxirgi darslar bo'yicha sanoqlar (dars identifikatori bilan, matnsiz) | Brauzeringizda | Hech kimga. Yordam bo'limidagi hisobotga dars identifikatorisiz kiradi | Har kuni yangilanadi yoki oxirgi 10 dars qoladi; kutubxonadan dars o'chirilganda o'chmaydi |
+| **Ish o'lchovlari** — bugungi sarf, Gemini TTS hisobi, oxirgi 7 kundagi Gemini TTS so'rovlari natijasi (faqat son), tarjima va ovoz tezligi, oxirgi darslar bo'yicha sanoqlar (dars identifikatori bilan, matnsiz) | Brauzeringizda | Hech kimga. Yordam bo'limidagi hisobotga dars identifikatorisiz kiradi | Har kuni yangilanadi, oxirgi 7 kun yoki oxirgi 10 dars qoladi; kutubxonadan dars o'chirilganda o'chmaydi |
 | **Diagnostika jurnali** — xato kodi, ish turi, vaqti va sayt nomi (masalan, udemy) | Brauzeringizda, oxirgi 50 ta yozuv | Hech kimga. Uni faqat o'zingiz nusxalab yuborishingiz mumkin | Eski yozuvlar o'z-o'zidan o'chadi |
 | **Subtitr fayli manzili** — sahifa so'ragan subtitr fayli va o'sha sahifa manzili | Brauzeringizda, vaqtinchalik | Hech kimga | Varaq yoki brauzer yopilguncha |
 
