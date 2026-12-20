@@ -51,7 +51,7 @@ The table lists every type of data Sado uses.
 | **Glossary and pronunciation list** | In your browser | Included in translation requests, so terms are translated and read the way you set them | Until you delete it |
 | **Voice** — audio read by Gemini TTS | In your browser | No one: replaying a line doesn't send it to the service again | The oldest is removed when the size limit is reached |
 | **Settings** — mode, voice, subtitle style, daily limit, consent | In your browser | No one | Until the extension is removed |
-| **Usage measurements** — today's usage, Gemini TTS count, translation and voice speed, counts for recent lessons (with the lesson identifier, no text) | In your browser | No one. Included in "Diagnostikani nusxalash" (copy diagnostics) without the lesson identifier | Reset daily or kept for the last 10 lessons; not removed when you delete a lesson from the Library |
+| **Usage measurements** — today's usage, Gemini TTS count, translation and voice speed, counts for recent lessons (with the lesson identifier, no text) | In your browser | No one. Included in the Yordam (Help) report without the lesson identifier | Reset daily or kept for the last 10 lessons; not removed when you delete a lesson from the Library |
 | **Diagnostics log** — error code, task type, time and site name (for example, udemy) | In your browser, last 50 entries | No one — unless you copy and send it yourself | Old entries are removed automatically |
 | **Subtitle file address** — the subtitle file a page requested and that page's address | In your browser, temporarily | No one | Until the tab or browser is closed |
 
@@ -166,7 +166,7 @@ Previous versions are listed at the end of the page.
 For privacy questions, suggestions or data deletion requests, write to
 [namazbaevshakhzod@gmail.com](mailto:namazbaevshakhzod@gmail.com) or to the Sado support bot on Telegram,
 [@sado_support_bot](https://t.me/sado_support_bot). Please include your Sado version: Settings → Yordam
-(Help) → «Diagnostikani nusxalash» (copy diagnostics) adds it for you.
+(Help) → «Texnik ma'lumotni nusxalash» (copy technical details) adds it for you.
 
 Messages you send to the bot, along with your name and Telegram username, are passed to the Sado author so they can
 reply. A small program on Cloudflare relays them. It does not store message text: to avoid repeating the "delivered" reply,
