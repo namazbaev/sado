@@ -1,6 +1,6 @@
 # Privacy policy
 
-Effective date: December 23, 2026 · Version 1.4
+Effective date: December 26, 2026 · Version 1.5
 
 Sado is an extension for Chrome and Microsoft Edge. It adds Uzbek subtitles and voice-over to online course videos.
 This page explains what data Sado works with, where it is stored and who it is sent to.
@@ -207,6 +207,9 @@ reply. A small program on Cloudflare relays them. It does not store message text
 it keeps only your Telegram ID and the time, and deletes them within 7 hours. The conversation stays in Telegram
 chats.
 
+If you join the Sado Pro list in the bot, your Telegram ID and the day you joined are kept on our Cloudflare server for up
+to one year, so we can message you when Pro is out. Send `/bekor` to the bot and they are deleted right away.
+
 ---
 
 This policy is published in Uzbek, English and Russian: [O'zbekcha](PRIVACY.uz.md) · [English](PRIVACY.en.md) ·
@@ -214,6 +217,7 @@ This policy is published in Uzbek, English and Russian: [O'zbekcha](PRIVACY.uz.m
 
 ### Version history
 
+- **1.5** — December 26, 2026. Contact: what the Sado Pro list in the Telegram bot stores and for how long.
 - **1.4** — December 23, 2026. Usage data was added: it is sent after you click «Roziman» and can be
   turned off separately. Section 7 says what is sent and how long it is kept.
 - **1.3** — December 23, 2026. The Microsoft Edge voices were removed: Sado no longer sends anything to Microsoft.

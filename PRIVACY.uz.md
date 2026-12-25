@@ -1,6 +1,6 @@
 # Maxfiylik siyosati
 
-Kuchga kirgan sana: 2026-yil 23-dekabr · Versiya 1.4
+Kuchga kirgan sana: 2026-yil 26-dekabr · Versiya 1.5
 
 Sado — Chrome va Microsoft Edge uchun kengaytma. U onlayn kurs videolariga o'zbekcha subtitr va ovoz qo'shadi. Bu
 sahifada Sado qanday ma'lumot bilan ishlashi, uni qayerda saqlashi va kimga yuborishi yozilgan.
@@ -211,6 +211,9 @@ Cloudflare'dagi kichik dastur uzatadi. U xabar matnini saqlamaydi: "yetkazildi" 
 uchun faqat Telegram ID'ingiz va vaqtni eslab qoladi va ularni 7 soat ichida o'chiradi. Yozishma Telegram chatlarida
 qoladi.
 
+Botda Sado Pro ro'yxatiga yozilsangiz, Pro chiqqanda xabar berish uchun Telegram ID'ingiz va yozilgan kuningiz
+Cloudflare'dagi serverimizda ko'pi bilan bir yil saqlanadi. Botga `/bekor` deb yozsangiz, ular darhol o'chadi.
+
 ---
 
 Bu siyosat o'zbek, ingliz va rus tillarida e'lon qilingan: [O'zbekcha](PRIVACY.uz.md) · [English](PRIVACY.en.md) ·
@@ -218,6 +221,7 @@ Bu siyosat o'zbek, ingliz va rus tillarida e'lon qilingan: [O'zbekcha](PRIVACY.u
 
 ### Versiyalar tarixi
 
+- **1.5** — 2026-yil 26-dekabr. Aloqa: Telegram botdagi Sado Pro ro'yxatida nima va qancha saqlanishi qo'shildi.
 - **1.4** — 2026-yil 23-dekabr. Foydalanish ma'lumotlari qo'shildi: ular «Roziman» tugmasidan keyin yuboriladi, ularni alohida
   o'chirish mumkin. Nima yuborilishi va qancha saqlanishi 7-bo'limda.
 - **1.3** — 2026-yil 23-dekabr. Microsoft Edge ovozlari olib tashlandi: Sado endi Microsoft'ga hech narsa
